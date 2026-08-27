@@ -1,3 +1,5 @@
+
+
 ### Setup kubernetes cluster
 
 #### followed by tutorial https://github.com/kelseyhightower/kubernetes-the-hard-way
@@ -59,7 +61,7 @@ cd etcd
 ```
 cd controller
 
-./bootstrap-controller.sh
+./bootstarp-controller.sh
 
 ```
 
